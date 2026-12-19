@@ -1,0 +1,85 @@
+{
+    "model_name": "ResilienceIQ Flood Severity Classifier",
+    "model_type": "Random Forest Classifier",
+    "model_version": "1.0",
+    "target": "Flood Type",
+    "classes": [
+        "Flood",
+        "Severe Flood"
+    ],
+    "accuracy": 0.5799492385786802,
+    "training_records": 3760,
+    "testing_records": 788,
+    "split_method": "GroupShuffleSplit by GaugeID",
+    "features": [
+        "T1d",
+        "T2d",
+        "T3d",
+        "T4d",
+        "T5d",
+        "T6d",
+        "T7d",
+        "T8d",
+        "T9d",
+        "T10d",
+        "Drainage Area",
+        "Catchment Relief",
+        "Catchment Length",
+        "Sinuosity Index",
+        "Form Factor",
+        "Drainage Density",
+        "Annual Mean Temperature",
+        "Annual Precipitation",
+        "Precipitation Seasonality",
+        "Road Density",
+        "Urban percentage",
+        "Population Density",
+        "KoppenGeiger Climate Type",
+        "Land cover",
+        "Soil type",
+        "lithology type"
+    ],
+    "feature_importance": [
+        {
+            "feature": "numeric__T1d",
+            "importance": 0.07209001250952846
+        },
+        {
+            "feature": "numeric__T2d",
+            "importance": 0.0559661748052818
+        },
+        {
+            "feature": "numeric__Annual Precipitation",
+            "importance": 0.05308194515476286
+        },
+        {
+            "feature": "numeric__T9d",
+            "importance": 0.04844444400950835
+        },
+        {
+            "feature": "numeric__T8d",
+            "importance": 0.047989639615356856
+        },
+        {
+            "feature": "numeric__T3d",
+            "importance": 0.04785960638220317
+        },
+        {
+            "feature": "numeric__T10d",
+            "importance": 0.04747814235300451
+        },
+        {
+            "feature": "numeric__Catchment Relief",
+            "importance": 0.04731885467663924
+        },
+        {
+            "feature": "numeric__T4d",
+            "importance": 0.04727759509271854
+        },
+        {
+            "feature": "numeric__T6d",
+            "importance": 0.044969002235072754
+        }
+    ],
+    "limitation": "Classifies severity of documented flood events; does not predict flood occurrence or infrastructure failure."
+}
