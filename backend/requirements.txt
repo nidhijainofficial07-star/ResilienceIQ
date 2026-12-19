@@ -1,10 +1,9 @@
-
 pandas
 numpy
 scikit-learn
 joblib
 fastapi
-uvicorn
+uvicorn[standard]
 matplotlib
 seaborn
 networkx
