@@ -372,6 +372,4 @@ Computer Engineering Student
 
 💻 **GitHub Repository:** [View Source Code](https://github.com/nidhijainofficial07-star/ResilienceIQ)
 
-🎥 **Project Demo:** [Watch the Demonstration](https://drive.google.com/file/d/1M2AIJKnCGX9qi7uSzB96bUT9pu8IpGWM/view?usp=sharing)
-
 Explore the project, review its implementation, and see how machine learning and graph-based infrastructure analysis work together to support disaster resilience.
